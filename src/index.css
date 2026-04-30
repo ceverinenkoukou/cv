@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 270 20% 98%;
+    --foreground: 270 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 270 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 270 30% 12%;
+
+    --primary: 270 60% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 330 70% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 270 15% 93%;
+    --muted-foreground: 270 10% 45%;
+
+    --accent: 25 90% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 270 15% 90%;
+    --input: 270 15% 90%;
+    --ring: 270 60% 55%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(270 60% 55%), hsl(330 70% 60%), hsl(25 90% 58%));
+    --gradient-soft: linear-gradient(135deg, hsl(270 60% 55% / 0.1), hsl(330 70% 60% / 0.1), hsl(25 90% 58% / 0.1));
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 18% 6%;
+    --foreground: 270 15% 92%;
+
+    --card: 240 18% 9%;
+    --card-foreground: 270 15% 92%;
+
+    --popover: 240 18% 9%;
+    --popover-foreground: 270 15% 92%;
+
+    --primary: 265 55% 65%;
+    --primary-foreground: 240 20% 8%;
+
+    --secondary: 280 35% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 15% 14%;
+    --muted-foreground: 270 8% 65%;
+
+    --accent: 35 75% 60%;
+    --accent-foreground: 240 20% 8%;
+
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 240 15% 16%;
+    --input: 240 15% 16%;
+    --ring: 265 55% 65%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(265 55% 65%), hsl(280 35% 55%), hsl(35 75% 60%));
+    --gradient-soft: linear-gradient(135deg, hsl(265 55% 65% / 0.08), hsl(280 35% 55% / 0.08), hsl(35 75% 60% / 0.08));
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .gradient-bg {
+    background-image: var(--gradient-primary);
+  }
+
+  .gradient-border {
+    border-image: var(--gradient-primary) 1;
+  }
+}
