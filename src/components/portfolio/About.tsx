@@ -37,7 +37,7 @@ export default function About() {
               je suis passionnée par la création d'applications web complètes et performantes.
             </p>
             <p className="text-muted-foreground leading-relaxed text-lg mb-8">
-              Avec une expérience en <strong className="text-foreground">Laravel, Django et React</strong>,
+              Avec une expérience en <strong className="text-foreground"> Django et React</strong>,
               je maîtrise le cycle complet du développement web — de la conception de bases de données
               à la mise en production, en passant par la création d'interfaces utilisateur intuitives.
             </p>

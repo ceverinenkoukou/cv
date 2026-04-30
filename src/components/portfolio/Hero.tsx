@@ -37,7 +37,7 @@ export default function Hero() {
           style={{ animationDelay: "0.3s", opacity: 0 }}
         >
           Passionnée par le développement web, je conçois des applications modernes
-          et performantes avec Laravel, React, Django et bien plus.
+          et performantes avec React, Django et bien plus.
         </p>
 
         <div
